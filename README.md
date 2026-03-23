@@ -1,5 +1,4 @@
-# my-first-app
-My first web application
+
 # StudyPlanner
 A task management app for students.
 
